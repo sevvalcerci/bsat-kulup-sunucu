@@ -1,0 +1,2 @@
+*/5 * * * * /home/sevval/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 sevval sevval 463 Dec  7 20:04 duyuru.sh
