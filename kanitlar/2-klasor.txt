@@ -1,0 +1,2 @@
+drwxrwxr-x 2 sevval kulup 4096 Dec  7 19:57 /srv/kulup
+kulup:x:1001:sevval
